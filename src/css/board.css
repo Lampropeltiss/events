@@ -1,0 +1,36 @@
+.game-board {
+  padding: 10px;
+  border-radius: 8px;
+
+  margin: 50px;
+  display: grid;
+  grid-template-columns: repeat(var(--size), 120px);
+  grid-template-rows: repeat(var(--size), 120px);
+  gap: 10px;
+  height: 510px;
+
+  transition: background-color 0.9s ease;
+
+  cursor: url('/src/img/hammerBase.png') 16 16, default;
+}
+
+.game-board.game-win {
+  background-color: olivedrab;
+}
+
+.game-board.game-fail {
+  background-color: brown;
+}
+
+.game-board.game-run {
+  background-color: gray;
+}
+
+.cell {
+  background-color: #292522;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

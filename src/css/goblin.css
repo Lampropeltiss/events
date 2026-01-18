@@ -1,0 +1,12 @@
+.goblin {
+  width: 100px;
+}
+
+.goblin:hover {
+  width: 130px;
+  cursor: url('/src/img/hammerUp.png') 16 16, pointer;
+}
+
+.goblin:active {
+  cursor: url('/src/img/hammerDown.png') 16 16, pointer;
+}

@@ -1,0 +1,42 @@
+.game {
+    display: flex;
+    /* margin: 10px; */
+    width: 90%;
+    color: aliceblue;
+}
+
+.game-info-panel {
+    display: block;
+    width: 35%;
+    margin: 50px 0px;
+}
+
+.game-title {
+    font-size: xxx-large;
+}
+
+.game-score {
+    font-size: x-large;
+    margin-top: 20px;
+}
+
+.game-log {
+    font-size: large;
+}
+
+.game-controls {
+    margin: 50px 0px;
+    width: 20%;
+}
+
+.game-win, .game-fail {
+    font-size: xx-large;
+}
+
+.game-win {
+    color: greenyellow;
+}
+
+.game-fail {
+    color: red;
+}
