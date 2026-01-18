@@ -16,7 +16,7 @@ class Board {
     for (let i = 0; i < this._boardSize; i++) {
       const cell = document.createElement('div');
       cell.className = 'cell';
-      this.board.appendChild(cell);
+      this.board.append(cell);
     }
   }
 
@@ -41,7 +41,7 @@ class Board {
   placeGoblinRandomly() {
     const cell = this.getRandomCell();
     this.initGoblin();
-    cell.appendChild(this.goblin);
+    cell.append(this.goblin);
   }
 }
 
